@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "remove_ads": {
+    "enabled": true,
+    "validity_hours": 48,
+    "supabase": {
+      "project_url": "https://fatpnvgzcrqckekfmncy.supabase.co",
+      "publishable_key": "PASTE_SB_PUBLISHABLE_KEY_HERE"
+    },
+    "links": {
+      "activation_page": "PASTE_REMOVE_ADS_WEBSITE_LINK_HERE",
+      "youtube_tutorial": "PASTE_YOUTUBE_TUTORIAL_LINK_HERE"
+    }
+  }
+}
